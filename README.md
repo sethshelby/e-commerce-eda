@@ -1,4 +1,4 @@
-# E-Commerce Data Cleaning & EDA 📊
+# E-Commerce Data Cleaning & EDA 
 
 This project demonstrates a full data cleaning and exploratory data analysis (EDA) pipeline using Python. The goal was to take a "dirty" e-commerce dataset and transform it into a reliable source for business insights.
 
