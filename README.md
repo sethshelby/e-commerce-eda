@@ -23,7 +23,7 @@ The dataset (`ecom_data.csv`) consists of **103 transactions** with the followin
 * **The Solution:** Stripped whitespace and special characters, then converted columns to `float64` and `int64`.
 
 ### 3. String Sanitization
-* **The Issue:** Leading/trailing spaces in column names (e.g., `" Product"`) caused errors, and inconsistent casing in categories led to fragmented grouping.
+* **The Issue:** Leading/trailing spaces in column names caused errors, and inconsistent casing in categories led to fragmented grouping.
 * **The Solution:** Applied `.str.strip()` and `.str.title()` across all categorical columns to ensure clean "Group By" operations.
 
 ##  Key Insights from Analysis
